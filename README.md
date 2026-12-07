@@ -16,12 +16,6 @@ python -m streamlit run app.py --server.address localhost
 ```
 Le premier lancement charge automatiquement la simulation dans `runtime/demo.sqlite3`. Rien n’est envoyé hors de l’application. Pour repartir d’une base fraîche sans effacer l’ancienne, définir `TPRM_DB` vers un nouveau fichier avant de relancer. Sur un hébergement partagé, cette version sans compte utilisateur ne doit pas recevoir de données réelles.
 
-## Démo pour un entretien (2 minutes)
-1. Ouvrir le tableau de bord, filtrer **Critique**, puis expliquer pourquoi ce niveau ne veut pas dire « non conforme ».
-2. Dans **Évaluations**, sélectionner **F01**, consulter les réponses, puis saisir une nouvelle évaluation. Montrer la différence entre « Oui » déclaré et « Oui » avec une référence documentaire.
-3. Dans **Remédiation**, essayer de clôturer une action : la référence de la preuve est obligatoire.
-4. Dans **Rapports et alertes**, exporter le registre et le rapport. La date de référence détermine les actions classées en retard.
-
 ## Fonctionnalités
 - Inventaire, questionnaire à huit contrôles, historique et calcul du risque inhérent et résiduel.
 - Cartographie probabilité × impact, RTO/RPO, suivi des tests PCA/PRA, actions correctives avec preuve.
